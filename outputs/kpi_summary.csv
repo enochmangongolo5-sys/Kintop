@@ -1,0 +1,16 @@
+Indicateur,Valeur,Valeur formatée
+Chiffre d'affaires encaissé (Completed),69943.87,"$69,943.87"
+Chiffre d'affaires potentiel (toutes commandes),81101.4,"$81,101.40"
+"Revenu ""à risque"" (Pending+Cancelled+Returned)",11157.529999999999,"$11,157.53"
+Nombre de commandes complétées,423.0,423
+Panier moyen (AOV),165.35193853427896,$165.35
+Unités vendues,919.0,919
+Taux de complétion,0.846,84.6%
+Taux de retour (sur total commandes),0.046,4.6%
+Taux d'annulation,0.026,2.6%
+Taux de commandes en attente,0.082,8.2%
+Part clients fidélité (Loyalty),0.28132387706855794,28.1%
+AOV clients fidélité,170.74168067226893,$170.74
+AOV clients non-fidélité,163.24213815789474,$163.24
+Part du CA en ligne (Online),0.3409767003169828,34.1%
+Part du CA weekend,0.37690808358187783,37.7%
